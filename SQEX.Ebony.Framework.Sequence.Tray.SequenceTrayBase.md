@@ -1,4 +1,4 @@
-* Subclass of: SQEX.Ebony.Framework.Sequence.SequenceActivatableNode
+* Subclass of: [SQEX.Ebony.Framework.Sequence.SequenceActivatableNode](https://github.com/youarebritish/Luminaire/wiki/SQEX.Ebony.Framework.Sequence.SequenceActivatableNode)
 * Examples
   * Are raw instances of this type ever used?
 
