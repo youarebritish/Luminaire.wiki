@@ -6,5 +6,7 @@
   * nodeIndex_: The index variable
   * getIndex: If the index variable is invalid, use this index instead.
   * element_: The retrieved element
+  * success_: Node to activate if an element was found
+  * failure_: Node to activate if no element was found
 
 On activate, returns an element in a list.
